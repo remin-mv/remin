@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+ios/build/
+ios/build_test/
+ios/*.xcodeproj/
+ios/uitest/
+ios/jobs/
+# never commit these
+*.key
+*api_key*
+agent.json
